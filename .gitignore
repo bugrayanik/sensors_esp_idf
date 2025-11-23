@@ -1,0 +1,26 @@
+# Build artifacts
+build/
+sdkconfig
+sdkconfig.old
+*.o
+*.a
+*.elf
+*.bin
+*.map
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+nul
+.DS_Store
+Thumbs.db
+
+# Python
+*.pyc
+__pycache__/
+
+# ESP-IDF
+managed_components/
+dependencies.lock

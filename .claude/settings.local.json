@@ -1,0 +1,39 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(idf.py:*)",
+      "Bash(dir:*)",
+      "Bash(%USERPROFILE%espesp-idfexport.bat)",
+      "Bash($USERPROFILEespesp-idfexport.bat)",
+      "Bash(where:*)",
+      "Bash(nul)",
+      "Bash(find:*)",
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(mkdir:*)",
+      "Bash(\"%USERPROFILE%\\esp\\esp-idf\\export.bat\")",
+      "WebFetch(domain:docs.espressif.com)",
+      "Bash(ren:*)",
+      "Bash(cmd.exe /c \"%USERPROFILE%\\esp\\esp-idf\\export.bat && idf.py build\")",
+      "Bash(cmd.exe /c \"call %USERPROFILE%\\esp\\esp-idf\\export.bat > nul && cd %CD% && idf.py build\")",
+      "Bash(cmd.exe /c build_project.bat)",
+      "WebFetch(domain:elektronikparcasatisi.com)",
+      "Bash(curl:*)",
+      "Bash(cmd.exe /c \"ren C:\\Users\\BugraY\\Desktop\\sensors\\components\\scd41\\scd41.c scd41_old.c\")",
+      "Bash(cmd.exe /c \"dir /b C:\\Users\\BugraY\\Desktop\\sensors\\components\\scd41\\*.c\")",
+      "Bash(cmd.exe /c \"idf.py build 2>&1 | head -100\")",
+      "Bash(cmd.exe /c \"ren C:\\Users\\BugraY\\Desktop\\sensors\\components\\hm3301\\hm3301.c hm3301_old.c\")",
+      "Bash(cmd.exe /c \"del C:\\Users\\BugraY\\Desktop\\sensors\\components\\bme688\\bme688_old.c\")",
+      "Bash(cmd.exe /c \"del C:\\Users\\BugraY\\Desktop\\sensors\\components\\scd41\\scd41_old.c\")",
+      "Bash(cmd.exe /c \"del C:\\Users\\BugraY\\Desktop\\sensors\\components\\hm3301\\hm3301_old.c\")",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git remote add:*)",
+      "Bash(git branch:*)",
+      "Bash(git push:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
